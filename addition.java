@@ -5,7 +5,7 @@ class addition
     int a=45;
     int b=70;
     
-    System.out.print("SUM="+(a+b));
+    System.out.println("SUM="+(a+b));
     System.out.println("GOOD BYE");
   }
 }
